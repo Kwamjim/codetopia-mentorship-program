@@ -21,3 +21,6 @@ codetopia-mentorship-program/
 
 ## Author
 James — GCTU | Codetopia Community Mentorship Program
+
+## Week 2 Preview
+Week 2 covers core Git workflows including branching, merging, and resolving conflicts.
