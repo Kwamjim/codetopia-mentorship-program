@@ -19,3 +19,6 @@ Commit messages are the story of a project. When you read git log --oneline mont
 Week 1 gave me a foundation I did not have before. The biggest shift was understanding that Git is not just a backup tool — it is a workflow. The staging area changed how I think: instead of saving everything at once, I can be intentional and group related changes into clean commits. Using git diff --staged before committing helped me catch mistakes early. And git commit --amend taught me it is okay to correct a commit rather than leave a messy history.
 
 Screenshot: screenshots/Screenshot (3305).png
+
+## Final Note
+This capstone marks the completion of Week 1. I now have a solid Git foundation and am ready to tackle branching and collaboration workflows in Week 2.
